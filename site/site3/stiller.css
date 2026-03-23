@@ -1,0 +1,19 @@
+/* Bu dosyanın içine kod yazmayınız.*/
+.soru{
+    background-color: #dbf9f3;
+    border: thin solid grey;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-top: 8px;
+}
+h1{
+    margin-top: 3px;
+    font-size: 14pt;
+    margin-bottom: 0px;
+}
+.aciklama{
+    margin-top: 0em;
+    font-size: 12pt;
+    border-bottom: double blue;
+    color: #666666;
+}

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Final 2016</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+			/****************************** CEVAPLAR *******************************/
+			/* Kodlarınızı bu style etiketi içine aşağıdaki ilgili alana yazınız.  */
+			/* CEVAP 1 */
+            
+            div#sayfa {
+                width: 700px;
+                margin: auto;
+                
+        }
+			/* CEVAP 2 */
+            nav {
+                background-color: darkgreen;
+            }
+			
+			/* CEVAP 3 */
+            nav a {
+                text-decoration: none; /*a.*/
+                display: block; /*b.*/
+                float: left; /*c.*/
+                padding: 6px 15px; /*d.*/
+                color: white; /*e.*/
+                font-family: Verdana; /*f.*/
+            }
+			
+			/* CEVAP 4 */
+            nav a:hover {
+                background-color: aqua;
+            }
+			
+			/* CEVAP 5 */
+            table.duzenli {
+                margin-top: 10px; /*a.*/
+                width: 100%; /*b.*/
+                border-collapse: collapse; /*c. TO REWATCH soon rn*/
+            }
+			
+			/* CEVAP 6 */
+            table.duzenli th{
+                background-color: darkgray; /*a.*/
+                color: white; /*b.*/
+                border-bottom: 4px double blue; /*c.*/
+            }
+			
+			/* CEVAP 7 */
+            table.duzenli tr.tek {
+                background-color: lightblue;
+            }
+
+            table.duzenli tr.cift {
+                background-color: lightgray;
+            }
+			
+			/* CEVAP 8 */
+            .oge {
+                border: 1px solid black; /*a.*/
+                width: 200px;/*b.*/
+                float: left;/*c.*/
+                margin: 10px;/*d.*/
+            }
+			
+			/* CEVAP 9 */
+            .oge img{
+                margin-left: 10px;
+                margin-top: 10px;
+            }
+			
+			/* CEVAP 10 */
+            .oge {
+                text-align: center;
+            }
+			
+		</style>
+    </head>
+    <body>
+		<!-- ***************  ÇOK ÖNEMLİ   *********************-->
+		<!-- Aşağıdaki bölümde KESİNLİKLE değişiklik yapmayınız.-->
+		<!-- HTML etiketlerinde değişiklik yaparsanız sınavınızın değerlendirilmesi mümkün değildir -->
+        <div id="sayfa" style="overflow: auto;">
+            <nav style="overflow: auto;">
+                <a href="#">Link 1</a>
+                <a href="#">Link 2</a>
+                <a href="#">Link 3</a>
+                <a href="#">Link 4</a>
+            </nav>
+            <table class="duzenli">
+                <tr>
+                    <th>No</th>
+                    <th>Adı Soyadı</th>
+                    <th>Vize</th>
+                    <th>Final</th>
+                    <th>Ortalama</th>
+                </tr>
+                <tr class="tek">
+                    <td>1</td>
+                    <td>Burcu Köse</td>
+                    <td>40</td>
+                    <td>80</td>
+                    <td>60</td>
+                </tr>
+                <tr class="cift">
+                    <td>2</td>
+                    <td>Burak Filiz</td>
+                    <td>50</td>
+                    <td>70</td>
+                    <td>60</td>
+                </tr>
+                <tr class="tek">
+                    <td>3</td>
+                    <td>Seray Çiçek</td>
+                    <td>80</td>
+                    <td>90</td>
+                    <td>85</td>
+                </tr>
+                <tr class="cift">
+                    <td>4</td>
+                    <td>Özgü Önem Tektaş</td>
+                    <td>60</td>
+                    <td>100</td>
+                    <td>80</td>
+                </tr>
+            </table>
+                   
+            <div style="overflow: auto; margin-top:20px;">
+                <div class="oge">
+                    <img src="resim/guvercin.jpg" />
+                    <p>
+                        <a href="https://tr.wikipedia.org/wiki/G%C3%BCvercin">Güvercin</a>
+                    </p>
+                </div>
+                <div class="oge">
+                    <img src="resim/kanarya.jpg" />
+                    <p>
+                        <a href="https://tr.wikipedia.org/wiki/Kanarya">Kanarya</a>
+                    </p>
+                </div>
+                <div class="oge">
+                    <img src="resim/muhabbet.jpg" />
+                    <p>
+                        <a href="https://tr.wikipedia.org/wiki/Muhabbet_ku%C5%9Fu">Muhabbet Kuşu</a>
+                    </p>
+                </div>
+                <div class="oge">
+                    <img src="resim/papagan.jpg" />
+                    <p>
+                        <a href="https://tr.wikipedia.org/wiki/Papa%C4%9Fan">Papağan</a>
+                    </p>
+                </div>
+                <div class="oge">
+                    <img src="resim/kartal.jpg" />
+                    <p>
+                        <a href="https://tr.wikipedia.org/wiki/Kartal">Kartal</a>
+                    </p>
+                </div>
+                <div class="oge">
+                    <img src="resim/sahin.jpg" />
+                    <p>
+                        <a href="https://tr.wikipedia.org/wiki/%C5%9Eahin">Şahin</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
